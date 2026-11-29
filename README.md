@@ -99,7 +99,7 @@ El resultado esperado debe mostrar `BUILD SUCCESS` con `Failures: 0, Errors: 0`.
 3. Copia el archivo `.war` dentro de la carpeta `webapps/` de tu instalación de **Apache Tomcat 10** (o despliégalo desde la consola administrativa de GlassFish).
 4. Inicia el servidor Tomcat (`bin/startup.sh` o `bin/startup.bat`).
 5. Accede desde el navegador o Tablet en la red local mediante:
-   `http://localhost:8080/royal-blades/` (o usando la IP privada del servidor en el local, por ejemplo `http://192.168.1.X:8080/royal-blades/`).
+   `http://<dirección ip>:<puerto>/royal-blades/` (o usando la IP privada del servidor en el local, por ejemplo `http://192.168.1.X:8080/royal-blades/`).
 
 #### Opción 2: Despliegue en la Nube (Render / Railway / Heroku con Docker)
 1. Configura una instancia gestionada de **MySQL 8.0** en la nube (ej. Railway o Aiven) y carga el esquema SQL.
@@ -119,7 +119,7 @@ Por seguridad, las credenciales sensibles no están escritas en el código fuent
 
 | Variable de Entorno | Descripción | Ejemplo de Valor |
 | :--- | :--- | :--- |
-| `DB_URL` | Cadena de conexión JDBC a MySQL | `jdbc:mysql://localhost:3306/royal_blades_db?useSSL=false&serverTimezone=UTC` |
+| `DB_URL` | Cadena de conexión JDBC a MySQL | `jdbc:mysql://<dirección ip>:3306/royal_blades_db?useSSL=false&serverTimezone=UTC` |
 | `DB_USER` | Usuario de la base de datos | `royal_app` |
 | `DB_PASSWORD` | Contraseña del usuario de BD | `TuPasswordSeguro2026` |
 | `SMTP_USER` | Correo remitente para confirmaciones | `citas@royalblades.com` |
